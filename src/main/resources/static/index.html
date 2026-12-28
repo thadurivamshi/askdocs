@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask the documents</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="ask">
+    <h1>Ask the documents</h1>
+    <p class="intro">Every answer comes from the files below, and shows the passage it was taken from.</p>
+    <form id="form">
+      <label for="question">Your question</label>
+      <div class="row">
+        <input id="question" name="question" maxlength="500" autocomplete="off" required>
+        <button type="submit">Ask</button>
+      </div>
+    </form>
+    <div class="examples" id="examples" aria-label="Example questions">
+      <button type="button">How long does a refund take?</button>
+      <button type="button">When is a life jacket retired?</button>
+      <button type="button">Can I bring my dog?</button>
+    </div>
+  </section>
+
+  <section class="result" id="result" aria-live="polite" hidden>
+    <div class="answer">
+      <h2 id="asked"></h2>
+      <p id="answer"></p>
+    </div>
+    <div class="evidence" id="evidence"></div>
+  </section>
+
+  <section class="files">
+    <h2>Files it reads</h2>
+    <ul id="files"></ul>
+    <p class="note">Brightwater Paddle Co. is an invented company, and its files were written for this sample.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
